@@ -35,6 +35,6 @@ Pour interconnecter l'infrastructure de minage avec l'environnement domotique (n
 L'intégration de Python 3, de `tinytuya` et de `pycryptodome` a un impact très maîtrisé sur les ressources de la carte de contrôle Xilinx, notamment grâce à l'utilisation d'un paquet pré-compilé (*wheel*) adapté à l'architecture `armv7l`, évitant ainsi toute phase de compilation lourde.
 
 Néanmoins, l'utilisation de la mémoire NAND intégrée à la carte de contrôle est alors dépassée et ne peut donc pas satisfaire l'ensemble des packages.
-L'utilisation d'une carte SD est donc nécessaire pour satisfaire l'ensemble.
+L'utilisation d'une carte SD est donc nécessaire pour satisfaire son fonctionnement.
 
 #### Auteur : *Sébastien DALIGAULT*. 
