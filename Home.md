@@ -6,9 +6,9 @@ Le projet Heater mining réside dans l’interconnexion d'un mineur de crypto-mo
 
 *******
 Table des matières
- 1. [Mes motivations](https://github.com/bastoon577-lang/Heater_Mining/wiki#mat%C3%A9riel-n%C3%A9cessaire)
+ 1. [Mes motivations](https://github.com/bastoon577-lang/Heater_Mining/wiki#mes-motivations)
  2. [Choix du matériel](https://github.com/bastoon577-lang/Heater_Mining/wiki#choix-du-mat%C3%A9riel)
- 3. [Principe de fonctionnement](https://github.com/bastoon577-lang/Heater_Mining/wikiprincipe-de-fonctionnement)
+ 3. [Principe de fonctionnement](https://github.com/bastoon577-lang/Heater_Mining/wiki#principe-de-fonctionnement)
 *******
 
 ## Mes motivations
@@ -47,6 +47,8 @@ Souhaitant :
 Je me suis dirigé vers une solution annexe où : 
 `CE N'EST PAS LE THERMOSTAT QUI PILOTE LE MINEUR, MAIS, LE MINEUR QUI ECOUTE LE THERMOSTAT AU TRAVERS DU PROTOCOLE TUYA (TCP/IP).`
 
+
+#### Auteur : *Sébastien DALIGAULT*. 
 
 
 
