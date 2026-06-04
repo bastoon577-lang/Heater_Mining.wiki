@@ -51,6 +51,8 @@ Cette stratégie permet de bénéficier de toutes les fonctionnalités du protoc
 
 <div align="center"><img width="949" height="640" alt="TUYA" src="https://github.com/user-attachments/assets/c9dba543-e03b-4746-bf70-fbc51c18c5a5" /></div>
 
+Le mécanisme de communication entre le mineur et le thermostat utilise un protocole sécurisé sur le port 6668 basé sur de l'**AES-GCM (Gaulois/Counter Mode)** qui n'est pas un simple chiffrement mais qui intègre une vérification d'intégrité couteuse en puissance de calculs et devant être traité efficacement par le CPU du Mineur, imposant par conséquent des [contraintes mémoire](https://github.com/bastoon577-lang/Heater_Mining/wiki/Contraintes-m%C3%A9moire)
+
 #### Auteur : *Sébastien DALIGAULT*. 
 
 
