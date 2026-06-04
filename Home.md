@@ -41,13 +41,13 @@ Je n'ai pas été chercher bien loin concernant le thermostat connecté; mes mot
 ## Principe de fonctionnement
 
 Souhaitant :
-1. Effectuer le piloter du mineur au travers du réseau TCP/IP (Ne pas faire de ON/OFF électrique avec le relais intégré au thermostat),
-2. Ne pas être intrusif vis à vis du thermostat (ne pas modifier le logiciel de celui-ci).
+1. Effectuer le pilotage du mineur au travers du réseau TCP/IP (Pas de ON/OFF électrique avec le relais intégré au thermostat),
+2. Ne pas être intrusif vis à vis du thermostat (Pas de modification logiciel sur celui-ci).
 
 Je me suis dirigé vers une solution annexe où : 
 `CE N'EST PAS LE THERMOSTAT QUI PILOTE LE MINEUR, MAIS, LE MINEUR QUI ECOUTE LE THERMOSTAT AU TRAVERS DU PROTOCOLE TUYA (TCP/IP) SUR LE LAN.`
 
-Cette stratégie permet de bénéficier de toutes les fonctionnalités du protocole TUYA avec le thermostat connecté au travers du Cloud TUYA (Paramétrages, Marche / Arrêt, etc.) (hors du LAN représenté par le trafic bleu), mais aussi, de garantir un fonctionnel du chauffage (dans le LAN, représenté par le trafic rouge).
+Cette stratégie permet de bénéficier de toutes les fonctionnalités du protocole TUYA avec le thermostat connecté au travers du Cloud TUYA (Paramétrages, Marche / Arrêt, etc.) (hors du LAN représenté par le trafic IP bleu), mais aussi, de garantir le fonctionnel du chauffage (dans le LAN, représenté par le trafic IP rouge).
 
 <div align="center"><img width="949" height="640" alt="TUYA" src="https://github.com/user-attachments/assets/c9dba543-e03b-4746-bf70-fbc51c18c5a5" /></div>
 
