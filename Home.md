@@ -20,7 +20,7 @@ J'ai souhaité dérisquer une solution permettant de chauffer l'habitat au trave
 Étant devenue peu onéreux, mon choix s'est porté sur un mineur S9 de la marque Antminer.
 Ce mineur est capable d'opérer à un hashrate de 14.5 TH/s par l'absorption d'une puissance de 1450W.
 
-<img width="400" height="281" alt="MINER" src="https://github.com/user-attachments/assets/eaf859bc-be6f-41de-b434-044f8a70f20a" />
+<div align="center"><img width="400" height="281" alt="MINER" src="https://github.com/user-attachments/assets/eaf859bc-be6f-41de-b434-044f8a70f20a" /></div> 
 
 Construit autour d'une carte de contrôle caractérisée ci-dessous, celle ci à pour objectif d'orchestrer à la fois le système d'exploitation embarqué mais aussi la communication de bas niveau avec les cartes de hachage.
 
@@ -36,7 +36,7 @@ Construit autour d'une carte de contrôle caractérisée ci-dessous, celle ci à
 
 Je n'ai pas été chercher bien loin concernant le thermostat connecté; mes motivations on portées sur le design, le prix et sur sa capacité de connexion au travers du protocole tuya. En effet, ne souhaitant pas réimplémenter toute la logique d'asservissement (plages horaires, températures, etc.), je voulais utiliser une solution intelligente et connectée me permettant d'opérer au pilotage du chauffage.
 
-<img width="373" height="350" alt="BEOK" src="https://github.com/user-attachments/assets/b9a3ec05-9c82-43ce-89a8-550b56d79742" />
+<div align="center"><img width="373" height="350" alt="BEOK" src="https://github.com/user-attachments/assets/b9a3ec05-9c82-43ce-89a8-550b56d79742" /></div>
 
 ## Principe de fonctionnement
 
@@ -49,7 +49,7 @@ Je me suis dirigé vers une solution annexe où :
 
 Cette stratégie permet de bénéficier de toutes les fonctionnalités du protocole TUYA avec le thermostat connecté au travers du Cloud TUYA (Paramétrages, Marche / Arrêt, etc.) (hors du LAN représenté par le trafic bleu), mais aussi, de garantir un fonctionnel du chauffage (dans le LAN, représenté par le trafic rouge).
 
-<img width="949" height="640" alt="TUYA" src="https://github.com/user-attachments/assets/c9dba543-e03b-4746-bf70-fbc51c18c5a5" />
+<div align="center"><img width="949" height="640" alt="TUYA" src="https://github.com/user-attachments/assets/c9dba543-e03b-4746-bf70-fbc51c18c5a5" /></div>
 
 #### Auteur : *Sébastien DALIGAULT*. 
 
