@@ -34,7 +34,7 @@ Construit autour d'une carte de contrôle caractérisée ci-dessous, celle ci à
 
 ### Le thermostat connecté
 
-Je n'ai pas été chercher bien loin concernant le thermostat connecté; mes motivations on portées sur le design, le prix et sur sa capacité de connexion au travers du protocole tuya. En effet, ne souhaitant pas réimplémenter toute la logique d'asservissement (plages horaires, températures, etc.), je voulais utiliser une solution intelligente et connectée me permettant d'opérer au pilotage du chauffage.
+Je n'ai pas été chercher bien loin concernant le thermostat connecté; mes motivations on portées sur le design, le prix et sur sa capacité de connexion au travers du [protocole TUYA](https://www.qub.nl/fr/faq/conditions/quest-ce-que-tuya/). En effet, ne souhaitant pas réimplémenter toute la logique d'asservissement (plages horaires, températures, etc.), je voulais utiliser une solution intelligente et connectée me permettant d'opérer au pilotage du chauffage.
 
 <div align="center"><img width="373" height="350" alt="BEOK" src="https://github.com/user-attachments/assets/b9a3ec05-9c82-43ce-89a8-550b56d79742" /></div>
 
