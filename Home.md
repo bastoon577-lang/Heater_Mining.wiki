@@ -2,7 +2,7 @@
 
 Le projet Heater mining réside dans l’interconnexion d'un mineur de crypto-monnaie et d'un thermostat connecté pour permettre le chauffage de l'habitat sur le réseau Local Area Network (LAN) du foyer.
 
-<img width="800" height="300" alt="Schéma_global" src="https://github.com/user-attachments/assets/9c0f9ee7-0cf2-4009-9c8e-e94505eed17c" /> 
+<div align="center"><img width="800" height="300" alt="Schéma_global" src="https://github.com/user-attachments/assets/9c0f9ee7-0cf2-4009-9c8e-e94505eed17c" /></div>
 
 *******
 Table des matières
