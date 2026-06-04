@@ -45,8 +45,11 @@ Souhaitant :
 2. Ne pas être intrusif vis à vis du thermostat (ne pas modifier le logiciel de celui-ci).
 
 Je me suis dirigé vers une solution annexe où : 
-`CE N'EST PAS LE THERMOSTAT QUI PILOTE LE MINEUR, MAIS, LE MINEUR QUI ECOUTE LE THERMOSTAT AU TRAVERS DU PROTOCOLE TUYA (TCP/IP).`
+`CE N'EST PAS LE THERMOSTAT QUI PILOTE LE MINEUR, MAIS, LE MINEUR QUI ECOUTE LE THERMOSTAT AU TRAVERS DU PROTOCOLE TUYA (TCP/IP) SUR LE LAN.`
 
+Cette stratégie permet de bénéficier de toutes les fonctionnalités du protocole TUYA avec le thermostat connecté au travers du Cloud TUYA (Paramétrages, Marche / Arrêt, etc.) (hors du LAN représenté par le trafic bleu), mais aussi, de garantir un fonctionnel du chauffage (dans le LAN, représenté par le trafic rouge).
+
+<img width="949" height="640" alt="TUYA" src="https://github.com/user-attachments/assets/c9dba543-e03b-4746-bf70-fbc51c18c5a5" />
 
 #### Auteur : *Sébastien DALIGAULT*. 
 
