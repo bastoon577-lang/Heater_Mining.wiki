@@ -2,23 +2,74 @@ L'obtention de ces 2 paramètres peut être effectué par la [plateforme Tuya Io
 
 *******
 Table des matières
- 1. [Lier l'application à Tuya Cloud]()
- 2. [Lier l'application Tuya]()
- 3. [Récupérer le DEVICE_ID]()
- 4. [Récupérer la LOCAL_KEY]()
+ 1. [Associer les appareils sur l'application SmartPhone Tuya]()
+ 2. [Créer un compte Tuya]()
+ 3. [Lier l'application à Tuya Cloud]()
+ 4. [Lier l'application Tuya]()
+ 5. [Récupérer les informations]()
 *******
 
+## Associer les appareils sur l'application SmartPhone Tuya
+1. Installer l'application Tuya sur votre SmartPhone, tablette ou autre,
+2. Associer le thermostat BEOK à Tuya en suivante la [procédure](https://www.beok-controls.com/Content/upload/pdf/202334945/rb16bed68-f48c-4dd8-8ff3-340930f6901c.pdf).
+
+## Créer un compte Tuya
+Procéder à la création d'un compte Tuya, puis se connecter sur [Tuya IoT Cloud](https://www.tuya.com/)
+
 ## Lier l'application à Tuya Cloud
-Il est tout d'abord nécessaire de créer un compte, puis de se connecter sur le portail Tuya IoT.
-Dans le menu de gauche, aller dans : Cloud -> Project Management
-Cliquer sur Create Cloud Project:
- 1. Donner un nom au projet (Thermostat-Home)
+Dans le menu de gauche, aller dans : Cloud -> Project Management, puis cliquer sur Create Cloud Project:
+ 1. Donner un nom au projet (ex : Thermostat-Home)
  2. Dans l'onglet Industry, définir "Smart Home"
- 3. Dans l'onglet Data Center, définir "Western Data Center" (Ce paramètre est crucial pour être trouvé)
-Sélectionner dans la table au moins Smart Home, puis valider.
+ 3. Dans l'onglet Data Center, définir "Central Europe Data Center" (Ce paramètre est crucial pour être trouvé)
+Garder dans la table les API sélectionnées par défaut, en s'assurant que 'Smart Home Device System' soit bien sélectionné, puis Valider.
 
 ## Lier l'application à Tuya
+Il est maintenant nécessaire de lier Tuya Cloud au compte Tuya afin d'extraire les devices:
+ 1. Dans le projet fraichement créé, cliquer sur l'onglet Devices
+ 2. Cliquer sur le sous onglet Link Tuya App Account
+ 3. Cliquer sur Add App Account (Un QR-Code apparait à l'écran)
 
-## Récupérer le DEVICE_ID
+Par l'intermédiaire du SmartPhone:
+ 1. Ouvrir l'application Tuya
+ 2. Ouvrir l'onglet Profil puis l'outil de scan QR-Code
+ 3. Scanner le QR-Code
+ 4. Valider
 
-## Récupérer la LOCAL_KEY
+## Récupérer les informations
+Il est alors possible d'extraire les informations nécessaires.
+
+### Le DEVICE_ID
+ 1. Cliquer sur l'onglet Devices,
+ 2. Cliquer sur le sous onglet All Devices
+
+Le thermostat est alors visible, vous trouverez l'information DEVICE_ID qu'il sera nécessaire de copier.
+<div align="center"><img width="1763" height="112" alt="4" src="https://github.com/user-attachments/assets/fc87ef1a-e45f-46d9-a2f0-9a490d6c4e90" /></div>
+
+### La LOCAL_KEY
+L'extraction de cette clé peut être effectué par l'intermédiaire de Tinytuya wizard que vous pouvez mettre en place par l’intermédiaire d'un environnement Python et des informations disponibles dans l'onglet Overview du projet Thermostat-Home.
+
+<div align="center"><img width="961" height="525" alt="7" src="https://github.com/user-attachments/assets/b40d70c8-7357-4a89-9d0e-94b8977ce9c5" /></div>
+
+ 1. Installer un environnement Python
+```
+python -m venv venv
+```
+ 2. Démarrer l'environnement
+```
+source venv/bin/activate
+```
+ 3. Installer tinytuya par l'intermédiaire de pip
+```
+pip install tinytuya
+```
+ 4. Générer la LOCAL_KEY par l'intermédiaire de l'utilitaire
+```
+python -m tinytuya wizard
+```
+L’exécution de l'utilitaire tinytuya wizard va alors demander quelques informations:
+ 1. L'API Key (ou Access ID)
+ 2. L'API Secret
+ 3. Le Device ID (extrait juste avant)
+ 4. Region (eu pour Central Europe)
+
+Puis fournit un fichier tinytuya.json muni de l'information apiDeviceID qui est la LOCAL_KEY qui nous intéresse.
