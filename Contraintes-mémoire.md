@@ -108,7 +108,8 @@ Le repositionnement de la carte SD sur le Mineur à permit de constater l'extens
 
 L'extension de la partition `overlay` est un indispensable pour permettre une parfaite maîtrise sur les ressources mémoires de la carte de contrôle Xilinx, et notamment sur l'installation de l'ensemble des packages nécessaire au fonctionnement.
 
-**Néanmoins, l'utilisation de la mémoire NAND intégrée à la carte de contrôle est alors dépassée et ne peut donc pas satisfaire l'ensemble des packages.
-L'utilisation d'une carte SD est donc nécessaire pour satisfaire son fonctionnement.**
+> ⚠️ **Néanmoins, l'utilisation de la mémoire NAND intégrée** à la carte de contrôle est alors dépassée et ne peut donc pas satisfaire l'ensemble des packages.
+>
+>L'utilisation d'une carte SD est donc nécessaire pour satisfaire son fonctionnement.**
 
 #### Auteur : *Sébastien DALIGAULT*. 
