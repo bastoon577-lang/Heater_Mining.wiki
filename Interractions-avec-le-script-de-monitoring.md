@@ -19,7 +19,7 @@ Par le renseignement des variables:
 | **DEVICE_VERSION** | La version du protocole Tuya  | Par défaut 3.5 |
 | **PERIODICITY** | Période de scrutation du Thermostat | Par défaut 5s |
 
-# Visualisation des Logs du Monitoring
+# Logs du Monitoring
 Dans l'incapacité de créer un nouvel onglet de Logs, j'ai exploité le monitoring de bosminer_monitor. Les logs générés par le custom_monitor deviennent alors visible par l'étiquette "custom_monitor".
  
 <div align="center"><img width="1500" height="500" alt="Logs" src="https://github.com/user-attachments/assets/7fc8cb44-9f80-4407-944b-b28bf1ce8f0c" /></div>
