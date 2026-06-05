@@ -1,12 +1,11 @@
-L'obtention de ces 2 paramètres peut être effectué par la [plateforme Tuya IoT Cloud](https://www.tuya.com/)
+L'obtention de ces 2 paramètres peut être effectué par l’intermédiera de la [plateforme Tuya IoT Cloud](https://www.tuya.com/)
 
 *******
 Table des matières
- 1. [Associer les appareils sur l'application SmartPhone Tuya]()
- 2. [Créer un compte Tuya]()
- 3. [Lier l'application à Tuya Cloud]()
- 4. [Lier l'application Tuya]()
- 5. [Récupérer les informations]()
+ 1. [Associer les appareils sur l'application SmartPhone Tuya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#associer-les-appareils-sur-lapplication-smartphone-tuya)
+ 2. [Créer un compte Tuya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#associer-les-appareils-sur-lapplication-smartphone-tuya)
+ 3. [Lier l'application à Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#lier-lapplication-%C3%A0-tuya-cloud)
+ 4. [Récupérer les informations](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#r%C3%A9cup%C3%A9rer-les-informations)
 *******
 
 ## Associer les appareils sur l'application SmartPhone Tuya
