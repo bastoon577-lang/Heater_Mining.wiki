@@ -15,7 +15,6 @@ Par le renseignement des variables:
 | **DEVICE_ID** | La valeur de DEVICE_ID [Wiki](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY) | Permettre la communication avec le Thermostat|
 | **DEVICE_IP** | L'Adresse IP du thermostat sur le réseau LAN | Permettre la communication avec le Thermostat|
 | **LOCAL_KEY** | La valeur de LOCAL_KEY [Wiki](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY) | Permettre la communication avec le Thermostat |
-| **HYSTERESIS** | Une valeur  | Sensibilité du Thermostat (par défaut 0.5°C) |
 | **DEVICE_VERSION** | La version du protocole Tuya  | Par défaut 3.5 |
 | **PERIODICITY** | Période de scrutation du Thermostat | Par défaut 5s |
 
