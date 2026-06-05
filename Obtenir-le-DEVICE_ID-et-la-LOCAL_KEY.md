@@ -3,7 +3,7 @@ L'obtention de ces 2 paramètres peut être effectué par l’intermédiera de l
 *******
 Table des matières
  1. [Associer les appareils sur l'application SmartPhone Tuya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#associer-les-appareils-sur-lapplication-smartphone-tuya)
- 2. [Créer un compte Tuya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#associer-les-appareils-sur-lapplication-smartphone-tuya)
+ 2. [Créer un compte Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#associer-les-appareils-sur-lapplication-smartphone-tuya-cloud)
  3. [Lier l'application à Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#lier-lapplication-%C3%A0-tuya-cloud)
  4. [Récupérer les informations](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#r%C3%A9cup%C3%A9rer-les-informations)
 *******
@@ -12,15 +12,16 @@ Table des matières
 1. Installer l'application Tuya sur votre SmartPhone, tablette ou autre,
 2. Associer le thermostat BEOK à Tuya en suivante la [procédure](https://www.beok-controls.com/Content/upload/pdf/202334945/rb16bed68-f48c-4dd8-8ff3-340930f6901c.pdf).
 
-## Créer un compte Tuya
-Procéder à la création d'un compte Tuya, puis se connecter sur [Tuya IoT Cloud](https://www.tuya.com/)
+## Créer un compte Tuya Cloud
+Procéder à la création d'un compte sur [Tuya IoT Cloud](https://www.tuya.com/), puis s'y connecter.
 
 ## Lier l'application à Tuya Cloud
 Dans le menu de gauche, aller dans : Cloud -> Project Management, puis cliquer sur Create Cloud Project:
  1. Donner un nom au projet (ex : Thermostat-Home)
  2. Dans l'onglet Industry, définir "Smart Home"
  3. Dans l'onglet Data Center, définir "Central Europe Data Center" (Ce paramètre est crucial pour être trouvé)
-Garder dans la table les API sélectionnées par défaut, en s'assurant que 'Smart Home Device System' soit bien sélectionné, puis Valider.
+ 4. Garder dans la table les API sélectionnées par défaut, en s'assurant que 'Smart Home Device System' soit bien sélectionné
+ 5. Valider.
 
 ## Lier l'application à Tuya
 Il est maintenant nécessaire de lier Tuya Cloud au compte Tuya afin d'extraire les devices:
@@ -72,3 +73,5 @@ L’exécution de l'utilitaire tinytuya wizard va alors demander quelques inform
  4. Region (eu pour Central Europe)
 
 Puis fournit un fichier tinytuya.json muni de l'information apiDeviceID qui est la LOCAL_KEY qui nous intéresse.
+
+#### Auteur : *Sébastien DALIGAULT*. 
