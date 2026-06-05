@@ -50,7 +50,9 @@ Afin de palier à ce problème, il est tout d'abord nécessaire d'étendre la se
 
 > ⚠️ **Absence d'outils de redimensionnement sur BraiinOS**
 >
-> Sur les versions installées de BraiinsOS (OpenWrt), les outils nécessaires au redimensionnement à chaud des partitions (parted, resize2fs, fdisks) ne sont pas présents ou exploitables directement en ligne de commande depuis le Mineur (ASIC). Il était donc impossible d'agrandir la partition overlay directement depuis le système en cours d'exécution. Afin de contourner cette limitation, j'ai décidé de travailler sur l'image système avant son déploiement sur une distribution Debian.
+> Sur les versions installées de BraiinsOS (OpenWrt), les outils nécessaires au redimensionnement à chaud des partitions (parted, resize2fs, fdisks) ne sont pas présents ou exploitables directement en ligne de commande depuis le Mineur (ASIC). Il était donc impossible d'agrandir la partition overlay directement depuis le système en cours d'exécution. 
+>
+>Afin de contourner cette limitation, j'ai décidé de travailler sur l'image système avant son déploiement sur une distribution Debian.
 
 Partant d'une image officielle [BraiinOS](https://feeds.braiins-os.com/), j'ai utilisé la `braiins-os_am1-s9_sd_2022-09-27-0-26ba61b9-22.08.1-plus`, puis sur une Debian, exécuter la procédure suivante:
 
@@ -106,7 +108,7 @@ Le repositionnement de la carte SD sur le Mineur à permit de constater l'extens
 
 L'extension de la partition `overlay` est un indispensable pour permettre une parfaite maîtrise sur les ressources mémoires de la carte de contrôle Xilinx, et notamment sur l'installation de l'ensemble des packages nécessaire au fonctionnement.
 
-Néanmoins, l'utilisation de la mémoire NAND intégrée à la carte de contrôle est alors dépassée et ne peut donc pas satisfaire l'ensemble des packages.
-L'utilisation d'une carte SD est donc nécessaire pour satisfaire son fonctionnement.
+**Néanmoins, l'utilisation de la mémoire NAND intégrée à la carte de contrôle est alors dépassée et ne peut donc pas satisfaire l'ensemble des packages.
+L'utilisation d'une carte SD est donc nécessaire pour satisfaire son fonctionnement.**
 
 #### Auteur : *Sébastien DALIGAULT*. 
