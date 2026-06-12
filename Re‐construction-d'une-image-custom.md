@@ -40,6 +40,44 @@ Créer le dossier `custom_monitor` dans `/usr/bin`:
 mkdir /usr/bin/custom_monitor
 ```
 
+Mettre à jour l'opkg :
+```
+opkg update
+```
+
+Installer `Python3` :
+```
+opkg install python3
+```
+
+Installer `pip` :
+```
+opkg install python3-pip
+```
+
+Ce positionner dans `/tmp` (la RAM) :
+```
+cd tmp/
+```
+
+Télécharger pycryptodome-3.21.0 [permettant le chiffrement lié à tynituya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Contraintes-m%C3%A9moire#pilotage-local-du-thermostat) :
+```
+wget https://dl.espressif.com/pypi/pycryptodome/pycryptodome-3.21.0-cp36-abi3-linux_armv7l.whl
+```
+
+Installer pycryptodome-3.21.0 :
+```
+pip3 install pycryptodome-3.21.0-cp36-abi3-linux_armv7l.whl
+```
+
+Installer tinytuya **(avec --no-deps)** :
+> ⚠️ L'argument **--no-deps** est crucial et permet l'installation de tinytuya uniquement, sans chercher à installer de mécanismes cryptographique.
+>
+> En conséquence, `tinytuya` utilisera le `pycryptodome-3.21.0` que nous venons d'installer.
+```
+pip3 install --no-deps tinytuya
+```
+
 Puis fermer la connexion SSH:
 ```
 exit
