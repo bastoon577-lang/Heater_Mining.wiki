@@ -62,9 +62,9 @@ source venv/bin/activate
 ```
 pip install tinytuya
 ```
- 4. Générer la LOCAL_KEY par l'intermédiaire de l'utilitaire
+ 4. Générer la LOCAL_KEY par l'intermédiaire de l'utilitaire (avec le DPS mapping)
 ```
-python -m tinytuya wizard
+python -m tinytuya wizard -device-file device.json
 ```
 L’exécution de l'utilitaire tinytuya wizard va alors demander quelques informations:
  1. L'API Key (ou Access ID)
@@ -73,5 +73,11 @@ L’exécution de l'utilitaire tinytuya wizard va alors demander quelques inform
  4. Region (eu pour Central Europe)
 
 Puis fournit un fichier tinytuya.json muni de **l'information apiDeviceID qui est la LOCAL_KEY qui nous intéresse**.
+
+### Les DP Name
+
+Nous avons profité de la commande précédente `-device-file` de l'utilitaire `tinytuya` pour en extraire le fichier `device.json`.
+Vous trouverez dans ce fichier le mapping DPS qui nous intéresse pour la [configuration du rc.local](https://github.com/bastoon577-lang/Heater_Mining/wiki/Interractions-avec-le-script-de-monitoring#param%C3%A9trage-du-monitoring).
+
 
 #### Auteur : *Sébastien DALIGAULT*. 
