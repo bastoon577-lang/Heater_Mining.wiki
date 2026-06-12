@@ -16,7 +16,7 @@ J'ai souhaité dérisquer une solution permettant de chauffer l'habitat au trave
 
 ## Choix du matériel
 
-### Le mineur
+### Un mineur
 Étant devenue peu onéreux, mon choix s'est porté sur un mineur S9 de la marque Antminer.
 Ce mineur est capable d'opérer à un hashrate de 14.5 TH/s par l'absorption d'une puissance de 1450W.
 
@@ -32,11 +32,21 @@ Construit autour d'une carte de contrôle caractérisée ci-dessous, celle ci à
 | **Contrôleur Réseau** | **PHY Ethernet 10/100 Mbps** | Piloté par un émetteur-récepteur dédié (ex: Realtek RTL8211E). Assure une liaison stable et à faible latence avec les pools de minage via le protocole Stratum. |
 | **Extension Externe** | **Lecteur de carte MicroSD** | Interface essentielle pour le débricage (*unbrick*), la réinitialisation matérielle ou le chargement d'un OS alternatif directement depuis un support amovible. |
 
-### Le thermostat connecté
+### Un thermostat connecté
 
 Je n'ai pas été chercher bien loin concernant le thermostat connecté; mes motivations on portées sur le design, le prix et sur sa capacité de connexion au travers du [protocole TUYA](https://www.qub.nl/fr/faq/conditions/quest-ce-que-tuya/). En effet, ne souhaitant pas réimplémenter toute la logique d'asservissement de température (plages horaires, températures, etc.), je voulais utiliser une solution intelligente et connectée me permettant de me concentrer uniquement sur la logique de pilotage du Mineur.
 
 <div align="center"><img width="373" height="350" alt="BEOK" src="https://github.com/user-attachments/assets/b9a3ec05-9c82-43ce-89a8-550b56d79742" /></div>
+
+### Une carte MicroSD (avec adaptateur)
+
+J'utilise une carte Micro SD et de son adaptateur SD constituant la mémoire principale du système.
+
+> ⚠️ **Taille minimum de 2Gb**
+>
+> Modifiant l'image principale de BraiinOS, j'ai porté la taille de l'image autour de 1.9Gb pour permettre [l'intégration logiciel en tenant compte des contraintes mémoires](https://github.com/bastoon577-lang/Heater_Mining/wiki/Contraintes-m%C3%A9moire).
+
+<div align="center"><img width="363" height="230" alt="SD" src="https://github.com/user-attachments/assets/b6eb13b9-e12d-4a3e-95de-c5bacb93d85f" /></div>
 
 ## Principe de fonctionnement
 
