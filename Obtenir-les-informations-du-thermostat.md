@@ -1,4 +1,4 @@
-L'obtention de ces 2 paramètres peut être effectué par l’intermédiera de la [plateforme Tuya IoT Cloud](https://www.tuya.com/)
+L'obtention des paramètres peut être effectué par l’intermédiaire de la [plateforme Tuya IoT Cloud](https://www.tuya.com/)
 
 *******
 Table des matières
@@ -72,6 +72,6 @@ L’exécution de l'utilitaire tinytuya wizard va alors demander quelques inform
  3. Le Device ID (extrait juste avant)
  4. Region (eu pour Central Europe)
 
-Puis fournit un fichier tinytuya.json muni de l'information apiDeviceID qui est la LOCAL_KEY qui nous intéresse.
+Puis fournit un fichier tinytuya.json muni de **l'information apiDeviceID qui est la LOCAL_KEY qui nous intéresse**.
 
 #### Auteur : *Sébastien DALIGAULT*. 
