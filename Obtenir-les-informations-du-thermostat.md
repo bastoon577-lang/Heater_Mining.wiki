@@ -2,10 +2,10 @@ L'obtention des paramètres peut être effectué par l’intermédiaire de la [p
 
 *******
 Table des matières
- 1. [Associer les appareils sur l'application SmartPhone Tuya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#associer-les-appareils-sur-lapplication-smartphone-tuya)
- 2. [Créer un compte Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#associer-les-appareils-sur-lapplication-smartphone-tuya-cloud)
- 3. [Lier l'application à Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#lier-lapplication-%C3%A0-tuya-cloud)
- 4. [Récupérer les informations](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-le-DEVICE_ID-et-la-LOCAL_KEY#r%C3%A9cup%C3%A9rer-les-informations)
+ 1. [Associer les appareils sur l'application SmartPhone Tuya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#associer-les-appareils-sur-lapplication-smartphone-tuya)
+ 2. [Créer un compte Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#associer-les-appareils-sur-lapplication-smartphone-tuya-cloud)
+ 3. [Lier l'application à Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#lier-lapplication-%C3%A0-tuya-cloud)
+ 4. [Récupérer les informations](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#r%C3%A9cup%C3%A9rer-les-informations)
 *******
 
 ## Associer les appareils sur l'application SmartPhone Tuya
@@ -69,7 +69,7 @@ python -m tinytuya wizard
 L’exécution de l'utilitaire tinytuya wizard va alors demander quelques informations:
  1. L'API Key (ou Access ID)
  2. L'API Secret
- 3. Le Device ID (extrait juste avant)
+ 3. Le Device ID (extrait [juste avant](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat/#le-device_id))
  4. Region (eu pour Central Europe)
 
 Puis fournit un fichier tinytuya.json muni de **l'information apiDeviceID qui est la LOCAL_KEY qui nous intéresse**.
