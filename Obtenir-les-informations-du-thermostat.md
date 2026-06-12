@@ -5,7 +5,8 @@ Table des matières
  1. [Associer les appareils sur l'application SmartPhone Tuya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#associer-les-appareils-sur-lapplication-smartphone-tuya)
  2. [Créer un compte Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#cr%C3%A9er-un-compte-tuya-cloud)
  3. [Lier l'application à Tuya Cloud](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#lier-lapplication-%C3%A0-tuya-cloud)
- 4. [Récupérer les informations](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#r%C3%A9cup%C3%A9rer-les-informations)
+ 4. [Lier l'application à Tuya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#lier-lapplication-%C3%A0-tuya)
+ 5. [Récupérer les informations](https://github.com/bastoon577-lang/Heater_Mining/wiki/Obtenir-les-informations-du-thermostat#r%C3%A9cup%C3%A9rer-les-informations)
 *******
 
 ## Associer les appareils sur l'application SmartPhone Tuya
