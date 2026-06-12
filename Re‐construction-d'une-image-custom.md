@@ -50,6 +50,38 @@ Envoyer le script `/custom_monitor` au travers de la commande `scp` sur le Mineu
 scp custom_monitor/* root@<IP-ADDRESS>:/usr/bin/custom_monitor
 ```
 
+# Modifier le `rc.local`
+
+Le `rc.local` est un script s'exécutant après le dernier service lors du démarrage d'une machine. Je l'utilise pour lancer le `custom_monitor`.
+Il est modifiable en ligne de commande par l'intermédiaire de `vi` en effectuant :
+```
+vi /etc/rc.local
+```
+Où au travers de l'interface WEB :
+ * Dans l'interface principale (System -> Status).
+ * Dans l'interface secondaire (System -> Startup).
+
+Insérer dans le `rc.local` :
+```
+# Put your custom commands here that should be executed once
+# the system init finished. By default this file does nothing.
+# Put ID of thermostat (24 bytes)
+export DEVICE_ID="xxxxxxxxxxxxxxxxxxxxxx"
+# Put IP address of thermostat
+export DEVICE_IP="192.168.1.124"
+# Put local key of thermostat (16 bytes)
+export LOCAL_KEY="xxxxxxxxxxxxxxxx"
+# Put device version (by default 3.5)
+#export  DEVICE_VERSION="3.5"
+# Put thermostat check periodicity (by default 5 seconds)
+#export  PERIODICITY="10"
+/usr/bin/python3 -u /usr/bin/custom_monitor/custom_monitor.py > /tmp/miner.log 2>&1 &
+exit 0
+```
+Avec les [éléments de paramétrage du Thermostat sur le Mineur](https://github.com/bastoon577-lang/Heater_Mining#param%C3%A9trer-le-thermostat-sur-le-mineur).
+
+# Fermeture du SSH
+
 Désactiver par sécurité le service SSH sur le Mineur au travers de l'interface WEB :
  * Dans l'interface principale (System -> Status).
  * Dans l'interface secondaire (System -> Administration -> SSH Access).
