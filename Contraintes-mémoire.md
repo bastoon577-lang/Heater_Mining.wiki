@@ -62,7 +62,7 @@ apt install parted
 ```
 Injecter de l'espace vide à la fin de l'image:
 ```
-dd if=/dev/zero bs=1M count=2000 >> braiins-os_am1-s9_sd_2022-09-27-0-26ba61b9-22.08.1-plus.img
+dd if=/dev/zero bs=1M count=1750 >> braiins-os_am1-s9_sd_2022-09-27-0-26ba61b9-22.08.1-plus.img
 ```
 Monter l'image dans le loopback:
 ```
