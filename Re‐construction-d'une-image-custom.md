@@ -86,3 +86,4 @@ Désactiver par sécurité le service SSH sur le Mineur au travers de l'interfac
  * Dans l'interface principale (System -> Status).
  * Dans l'interface secondaire (System -> Administration -> SSH Access).
 
+#### Auteur : *Sébastien DALIGAULT*. 
