@@ -110,6 +110,6 @@ L'extension de la partition `overlay` est un indispensable pour permettre une pa
 
 > ⚠️ **Néanmoins, l'utilisation de la mémoire NAND intégrée** à la carte de contrôle est alors dépassée et ne peut donc pas satisfaire l'ensemble des packages.
 >
->L'utilisation d'une carte SD est donc nécessaire pour satisfaire son fonctionnement.**
+>L'utilisation d'une carte SD est donc nécessaire pour satisfaire son fonctionnement; qui pourrai même passer sur moins de 2Go, mais à quoi bon, pas sûr qu'il y en ai encore dans la nature.
 
 #### Auteur : *Sébastien DALIGAULT*. 
