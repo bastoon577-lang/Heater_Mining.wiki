@@ -57,7 +57,7 @@ opkg install python3-pip
 
 Ce positionner dans `/tmp` (la RAM) :
 ```
-cd tmp/
+cd /tmp/
 ```
 
 Télécharger pycryptodome-3.21.0 [permettant le chiffrement lié à tynituya](https://github.com/bastoon577-lang/Heater_Mining/wiki/Contraintes-m%C3%A9moire#pilotage-local-du-thermostat) :
