@@ -100,8 +100,8 @@ Le repositionnement de la carte SD sur le Mineur à permit de constater l'extens
 |tmpfs | 503.7M | 804.0K | 502.9M | 0% | /tmp
 |/dev/mmcblk0p1 | 39.9M | 20.1M | 19.8M | 50% | /tmp/mnt/boot
 |ubi0:rootfs | 112.8M | 22.4M | 90.4M | 20% | /tmp/mnt/antminer_rootfs
-|**/dev/mmcblk0p2** | **1.9G** | **73.8M** | **1.8G** | **4%** | **/overlay**
-|**overlayfs:/overlay** | **1.9G** | **73.8M** | **1.8G** | **4%** | **/**
+|**/dev/mmcblk0p2** | **1.7G** | **73.4M** | **1.5G** | **4%** | **/overlay**
+|**overlayfs:/overlay** | **1.7G** | **73.4M** | **1.5G** | **4%** | **/**
 |tmpfs | 512.0K | 0 | 512.0K | 0% | /dev
 
 # Conclusion
