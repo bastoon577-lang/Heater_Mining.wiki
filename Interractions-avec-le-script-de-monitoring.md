@@ -7,7 +7,11 @@ Afin d'éviter tous risques d'attaques sur le service SSH, j'ai souhaité le lai
 >
 > Le paramétrage du Monitoring doit être effectué par la modification du fichier `rc.local`, accessible par l'interface WEB du Mineur suivant:
 
-<div align="center"><img width="1500" height="500" alt="RcLocal" src="https://github.com/user-attachments/assets/44b4a6aa-a5cf-4073-bdf4-887ad21cc815" /></div>
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/44b4a6aa-a5cf-4073-bdf4-887ad21cc815"/>
+  </picture>
+</div>
 
 > **Information**
 >
