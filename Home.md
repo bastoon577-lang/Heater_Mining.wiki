@@ -2,7 +2,11 @@
 
 Le projet Heater mining réside dans l’interconnexion d'un mineur de crypto-monnaie et d'un thermostat connecté pour permettre le chauffage de l'habitat sur le réseau Local Area Network (LAN) du foyer.
 
-<div align="center"><img width="800" height="300" alt="Schéma_global" src="https://github.com/user-attachments/assets/9c0f9ee7-0cf2-4009-9c8e-e94505eed17c" /></div>
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/9c0f9ee7-0cf2-4009-9c8e-e94505eed17c"/>
+  </picture>
+</div>
 
 *******
 Table des matières
@@ -20,7 +24,11 @@ J'ai souhaité dérisquer une solution permettant de chauffer l'habitat au trave
 Étant devenue peu onéreux, mon choix s'est porté sur un mineur S9 de la marque Antminer.
 Ce mineur est capable d'opérer à un hashrate de 14.5 TH/s par l'absorption d'une puissance de 1450W.
 
-<div align="center"><img width="400" height="281" alt="MINER" src="https://github.com/user-attachments/assets/eaf859bc-be6f-41de-b434-044f8a70f20a" /></div> 
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/eaf859bc-be6f-41de-b434-044f8a70f20a"/>
+  </picture>
+</div>
 
 Construit autour d'une carte de contrôle caractérisée ci-dessous, celle ci à pour objectif d'orchestrer à la fois le système d'exploitation embarqué mais aussi la communication de bas niveau avec les cartes de hachage.
 
@@ -36,7 +44,11 @@ Construit autour d'une carte de contrôle caractérisée ci-dessous, celle ci à
 
 Je n'ai pas été chercher bien loin concernant le thermostat connecté; mes motivations on portées sur le design, le prix et sur sa capacité de connexion au travers du [protocole TUYA](https://www.qub.nl/fr/faq/conditions/quest-ce-que-tuya/). En effet, ne souhaitant pas réimplémenter toute la logique d'asservissement de température (plages horaires, températures, etc.), je voulais utiliser une solution intelligente et connectée me permettant de me concentrer uniquement sur la logique de pilotage du Mineur.
 
-<div align="center"><img width="373" height="350" alt="BEOK" src="https://github.com/user-attachments/assets/b9a3ec05-9c82-43ce-89a8-550b56d79742" /></div>
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/b9a3ec05-9c82-43ce-89a8-550b56d79742"/>
+  </picture>
+</div>
 
 ### Une carte MicroSD (avec adaptateur)
 
@@ -46,7 +58,11 @@ J'utilise une carte Micro SD et de son adaptateur SD constituant la mémoire pri
 >
 > Modifiant l'image principale de BraiinOS, j'ai porté la taille de l'image autour de 1.9Gb pour permettre [l'intégration logiciel en tenant compte des contraintes mémoires](https://github.com/bastoon577-lang/Heater_Mining/wiki/Contraintes-m%C3%A9moire).
 
-<div align="center"><img width="363" height="230" alt="SD" src="https://github.com/user-attachments/assets/b6eb13b9-e12d-4a3e-95de-c5bacb93d85f" /></div>
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/b6eb13b9-e12d-4a3e-95de-c5bacb93d85f"/>
+  </picture>
+</div>
 
 ## Principe de fonctionnement
 
@@ -59,7 +75,11 @@ Je me suis dirigé vers une solution annexe où :
 
 Cette stratégie permet de bénéficier de toutes les fonctionnalités du protocole TUYA avec le thermostat connecté au travers du Cloud TUYA (Paramétrages, Marche / Arrêt, etc.) (hors du LAN représenté par le trafic IP bleu), mais aussi, de garantir le fonctionnel du chauffage (dans le LAN, représenté par le trafic IP rouge).
 
-<div align="center"><img width="949" height="640" alt="TUYA" src="https://github.com/user-attachments/assets/c9dba543-e03b-4746-bf70-fbc51c18c5a5" /></div>
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/c9dba543-e03b-4746-bf70-fbc51c18c5a5"/>
+  </picture>
+</div>
 
 Le mécanisme de communication entre le mineur et le thermostat utilise un protocole sécurisé sur le port 6668 basé sur de l'**AES-GCM (Gaulois/Counter Mode)** qui n'est pas un simple chiffrement mais qui intègre une vérification d'intégrité couteuse en puissance de calculs et devant être traité efficacement par le CPU du Mineur, imposant par conséquent des [contraintes mémoire expliquées dans le Wiki](https://github.com/bastoon577-lang/Heater_Mining/wiki/Contraintes-m%C3%A9moire)
 
