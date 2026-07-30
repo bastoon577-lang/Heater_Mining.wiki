@@ -44,12 +44,21 @@ Il est alors possible d'extraire les informations nécessaires.
  2. Cliquer sur le sous onglet All Devices
 
 Le thermostat est alors visible, vous trouverez l'information DEVICE_ID qu'il sera nécessaire de copier.
-<div align="center"><img width="1763" height="112" alt="4" src="https://github.com/user-attachments/assets/fc87ef1a-e45f-46d9-a2f0-9a490d6c4e90" /></div>
+
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/fc87ef1a-e45f-46d9-a2f0-9a490d6c4e90" />
+  </picture>
+</div>
 
 ### La LOCAL_KEY
 L'extraction de cette clé peut être effectué par l'intermédiaire de Tinytuya wizard que vous pouvez mettre en place par l’intermédiaire d'un environnement Python et des informations disponibles dans l'onglet Overview du projet Thermostat-Home.
 
-<div align="center"><img width="961" height="525" alt="7" src="https://github.com/user-attachments/assets/b40d70c8-7357-4a89-9d0e-94b8977ce9c5" /></div>
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/b40d70c8-7357-4a89-9d0e-94b8977ce9c5" />
+  </picture>
+</div>
 
  1. Installer un environnement Python
 ```
