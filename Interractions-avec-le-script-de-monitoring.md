@@ -32,8 +32,12 @@ Renseigner le `rc.local` des valeurs suivantes:
 
 # Logs du Monitoring
 Dans l'incapacité de créer un nouvel onglet de Logs, j'ai exploité le monitoring de bosminer_monitor. Les logs générés par le custom_monitor deviennent alors visibles par l'étiquette `custom_monitor`.
- 
-<div align="center"><img width="1500" height="500" alt="Logs" src="https://github.com/user-attachments/assets/7fc8cb44-9f80-4407-944b-b28bf1ce8f0c" /></div>
+
+<div align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/7fc8cb44-9f80-4407-944b-b28bf1ce8f0c"/>
+  </picture>
+</div>
 
 > ⚠️ **Au démarrage du Monitoring, les informations de configuration sont exposées**
 >
